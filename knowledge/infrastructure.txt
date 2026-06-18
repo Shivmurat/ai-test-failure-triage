@@ -1,0 +1,8 @@
+Host remediation timeout usually occurs
+during cluster upgrades.
+
+Recommended actions:
+
+1. Verify host connectivity.
+2. Check vCenter tasks.
+3. Validate cluster health.

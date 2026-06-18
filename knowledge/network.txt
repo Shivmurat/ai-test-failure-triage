@@ -1,0 +1,5 @@
+Connection refused errors usually indicate:
+
+- Service unavailable
+- Firewall blocking traffic
+- DNS issues

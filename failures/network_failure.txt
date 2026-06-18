@@ -1,0 +1,5 @@
+Test: test_nsxt_connectivity
+
+Connection refused
+Unable to reach endpoint
+Timeout after 60 seconds

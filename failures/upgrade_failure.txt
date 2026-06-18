@@ -1,0 +1,8 @@
+Test: test_vcenter_upgrade
+
+AssertionError:
+Expected cluster state HEALTHY
+Actual cluster state DEGRADED
+
+Host remediation timed out
+Cluster health check failed

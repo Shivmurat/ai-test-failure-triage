@@ -1,0 +1,5 @@
+Test: test_api_login
+
+HTTP 500 Internal Server Error
+NullPointerException
+Application startup incomplete
